@@ -1,0 +1,16 @@
+Full Name,Phone Number,Email Address,Company Name,City,State,Lead Status,Remarks,Source,Date Added
+John Doe,+91 9876543210,john.doe@example.com,GrowEasy,Mumbai,Maharashtra,Interested - Follow Up,Client is asking to reschedule demo,Leads On Demand,2026-05-13 14:20:48
+Sarah Johnson,+91 9876543211,sarah.johnson@example.com,Tech Solutions,Bangalore,Karnataka,Could Not Reach,Person was busy will try again next week,,2026-05-13 14:25:30
+Rajesh Patel,+91 9876543212,rajesh.patel@example.com,Startup Inc,Delhi,Delhi,Not Interested,Not interested in our services,,2026-05-13 14:30:15
+Priya Singh,+91 9876543213,priya.singh@example.com,Enterprise Corp,Pune,Maharashtra,Closed Won,"Deal closed, onboarding in progress",,2026-05-13 14:35:22
+Amit Kumar,9876543214,amit.kumar@gmail.com,Realty Group,Hyderabad,Telangana,Follow Up,"Called twice, asked to call back on Monday",,2026-06-01 09:15:00
+Lisa Wang,,lisa.wang@techstartup.io,TechStartup.io,San Francisco,,New Lead,Signed up via website form,Eden Park,2026-06-02 11:30:00
+Mohammed Ali,+971 501234567,m.ali@emirates.ae,Emirates Trading,Dubai,,Hot Lead,Ready to buy - schedule demo ASAP,,2026-06-03 16:45:22
+Sneha Reddy,+91 8765432109;+91 9988776655,sneha.r@outlook.com;sneha.reddy@company.in,,Bangalore,Karnataka,Warm Lead,"Multiple contacts provided, prefers WhatsApp",Sarjapur Plots,2026-06-04 08:00:00
+,,no-reply@spam.test,,,,,Junk record - skip this,,"not a date"
+David Chen,+1 4155551234,david@example.com,Pacific Holdings,Los Angeles,California,Connected,"Interested in 2BHK, possession by Dec 2026",Meridian Tower,2026-06-05 13:20:00
+Fatima Zahra,+91 7654321098,fatima.z@gmail.com,HomeQuest,Chennai,Tamil Nadu,Sale Done,Payment received and agreement signed,Varah Swamy,2026-06-06 10:10:10
+Ravi Sharma,+91 6543210987,,BuildRight Construction,Jaipur,Rajasthan,Bad Lead,Wrong number - person denied any inquiry,,2026-06-07 14:30:00
+Anonymous,,,,,,,No contact info at all,,
+Meera Nair,+91 9123456780,meera.n@infosys.com,Infosys,Kochi,Kerala,Good Lead,"Wants 3BHK in Sarjapur, budget 80L-1Cr",Sarjapur Plots,2026-06-08 09:45:30
+Tom Wilson,+44 7911123456,tom.w@london.co.uk,London Properties,London,,Did Not Connect,International lead - timezone issue,,2026-06-09 18:00:00
